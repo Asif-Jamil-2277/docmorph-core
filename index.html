@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickPDF - Simple Tools Box</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>⚡ QuickPDF Tools</h1>
+            <p>No uploads, no login. Simple and 100% private.</p>
+        </header>
+
+        <!-- Tool 1: Text to PDF Generator -->
+        <div class="tool-card">
+            <h3>📝 Create PDF from Text</h3>
+            <textarea id="pdf-text-input" placeholder="Yahan apna text likhein ya paste karein..."></textarea>
+            <button id="generate-pdf-btn" class="btn">Download PDF File</button>
+        </div>
+
+        <!-- Tool 2: Read PDF File -->
+        <div class="tool-card">
+            <h3>🔍 Read PDF Content</h3>
+            <div class="file-upload-zone">
+                <label for="pdf-file-picker" class="file-label">Select PDF File</label>
+                <input type="file" id="pdf-file-picker" accept=".pdf">
+            </div>
+            <div id="pdf-output-log" class="output-box">
+                File select kijiye uski details dekhne ke liye...
+            </div>
+        </div>
+    </div>
+
+    <!-- Embedding standard pdf-lib library for real client-side generation -->
+    <script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+[
+    {
+        "step": 1,
+        "instruction": "Please enter your official Training Access Key (REG12345) to unlock the interface panels.",
+        "targetId": "username",
+        "eventType": "input",
+        "expectedValue": "REG12345",
+        "successMessage": "Access authorized! Interface panels unlocked."
+    },
+    {
+        "step": 2,
+        "instruction": "Click on the Profile Category dropdown and select 'Data Analyst' to configure the module focus.",
+        "targetId": "profile-selector",
+        "eventType": "change",
+        "expectedValue": "data-analyst",
+        "successMessage": "Role set to Data Analyst."
+    },
+    {
+        "step": 3,
+        "instruction": "Enable the 'Accept Training Terms' checkbox to confirm your compliance validation status.",
+        "targetId": "terms-checkbox",
+        "eventType": "change",
+        "expectedValue": "true",
+        "successMessage": "Compliance policy verified."
+    },
+    {
+        "step": 4,
+        "instruction": "Everything is primed. Finalize the initialization sequence by clicking the 'Deploy Environment' button.",
+        "targetId": "submit-btn",
+        "eventType": "click",
+        "successMessage": "Environment deployed successfully! Module 100% complete. 🎉"
+    }
+]
